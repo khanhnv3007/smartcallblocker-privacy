@@ -4,86 +4,91 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Privacy Policy — Smart Call Blocker</title>
-<meta name="description" content="Privacy policy for Smart Call Blocker iOS app. 100% offline, no data collection.">
-<style>
-  :root { color-scheme: light dark; }
-  * { box-sizing: border-box; }
-  body {
-    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
-    max-width: 720px; margin: 0 auto; padding: 2rem 1.25rem 4rem;
-    color: #1d1d1f; background: #fff;
-  }
-  @media (prefers-color-scheme: dark) { body { color:#f5f5f7; background:#000; } a { color:#0a84ff; } table th { background:#1c1c1e; } table td,table th { border-color:#2c2c2e; } }
-  h1 { font-size: 2rem; margin: 0 0 .25rem; letter-spacing: -0.02em; }
-  h2 { font-size: 1.25rem; margin: 2rem 0 .5rem; letter-spacing: -0.01em; }
-  .meta { color: #86868b; font-size: .9rem; margin-bottom: 2rem; }
-  table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
-  th, td { padding: .6rem .75rem; border: 1px solid #e5e5ea; text-align: left; vertical-align: top; }
-  th { background: #f5f5f7; font-weight: 600; }
-  ul { padding-left: 1.25rem; }
-  li { margin: .25rem 0; }
-  a { color: #0071e3; text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  hr { border: 0; border-top: 1px solid #e5e5ea; margin: 2rem 0; }
-  footer { color: #86868b; font-size: .85rem; margin-top: 3rem; }
-  strong { font-weight: 600; }
-</style>
+<meta name="description" content="Privacy policy for Smart Call Blocker for iPhone. No data collected, no servers.">
+<link rel="canonical" href="https://khanhnv3007.github.io/smartcallblocker-privacy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Smart Call Blocker">
+<meta property="og:title" content="Privacy Policy — Smart Call Blocker">
+<meta property="og:description" content="Privacy policy for Smart Call Blocker for iPhone. No data collected, no servers.">
+<meta property="og:url" content="https://khanhnv3007.github.io/smartcallblocker-privacy/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230066cc'/%3E%3Cpath d='M32 10l18 7v13c0 12-7.5 20-18 24C21.500 50 14 42 14 30V17z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-  <h1>Privacy Policy — Smart Call Blocker</h1>
-  <div class="meta">Last updated: July 2026</div>
+<nav aria-label="Site">
+  <a href="./" aria-current="page">Privacy Policy</a>
+  <a href="support.html">Support</a>
+  <a href="https://apps.apple.com/app/id6762715040">App Store</a>
+</nav>
+<main>
+<h1>Privacy Policy — Smart Call Blocker</h1>
+<p class="meta">Last updated: December 2026</p>
 
-  <h2>Summary</h2>
-  <p>Smart Call Blocker does <strong>not</strong> collect, transmit, or store any personal data on external servers. The app runs entirely offline on your device.</p>
+<h2>Summary</h2>
+<p><strong>No data collected. No servers. Just your iPhone and your iCloud.</strong> Blocking runs entirely on your device, even offline. Your patterns sync only through your own private iCloud. We run no servers and never see your numbers.</p>
 
-  <h2>Data Collection</h2>
-  <p>Smart Call Blocker does <strong>NOT</strong> collect any personal data. There are no analytics SDKs, advertising SDKs, or telemetry of any kind embedded in the app.</p>
+<h2>Data Collection</h2>
+<p>Smart Call Blocker does <strong>NOT</strong> collect any personal data. There are no analytics SDKs, advertising SDKs, or telemetry of any kind embedded in the app.</p>
 
-  <h2>What We Access</h2>
-  <table>
-    <thead><tr><th>Data</th><th>Purpose</th><th>Stored</th></tr></thead>
-    <tbody>
-      <tr><td>Phone number patterns you create</td><td>Generate the block list</td><td>Locally on your device</td></tr>
-      <tr><td>CallKit integration</td><td>System-level call blocking</td><td>Never transmitted</td></tr>
-      <tr><td>SMS sender numbers (only if you enable SMS filtering)</td><td>Matched on-device against your patterns to classify junk texts</td><td>Never stored, never transmitted — the filter runs entirely on your device</td></tr>
-      <tr><td>iCloud sync (opt-in)</td><td>Sync rules across your devices</td><td>Your personal iCloud account (Apple-managed)</td></tr>
-    </tbody>
-  </table>
+<h2>What We Access</h2>
+<table role="table">
+  <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Data</th><th role="columnheader" scope="col">Purpose</th><th role="columnheader" scope="col">Stored</th></tr></thead>
+  <tbody role="rowgroup">
+    <tr role="row"><td role="cell">Phone number patterns you create, with their labels</td><td role="cell" data-label="Purpose">Build the block list and the allow list</td><td role="cell" data-label="Stored">On your device, and in your private iCloud if you are signed in</td></tr>
+    <tr role="row"><td role="cell">CallKit integration</td><td role="cell" data-label="Purpose">System-level call blocking</td><td role="cell" data-label="Stored">The block list is handed to iOS on your device and is never sent to us</td></tr>
+    <tr role="row"><td role="cell">SMS sender numbers (only if you enable SMS filtering)</td><td role="cell" data-label="Purpose">Matched on-device against your patterns to classify junk texts</td><td role="cell" data-label="Stored">Never stored, never transmitted — the filter runs entirely on your device</td></tr>
+    <tr role="row"><td role="cell">What you share to the app: a contact card, an image or text</td><td role="cell" data-label="Purpose">Find the phone numbers in it so you can block them</td><td role="cell" data-label="Stored">The numbers, the time and the kind of item, on your device, until you review them in the app</td></tr>
+    <tr role="row"><td role="cell">iCloud sync (on for everyone signed in to iCloud)</td><td role="cell" data-label="Purpose">Keep your patterns the same across your devices</td><td role="cell" data-label="Stored">Your private iCloud database (Apple-managed)</td></tr>
+  </tbody>
+</table>
 
-  <h2>What We Do NOT Access</h2>
-  <ul>
-    <li>Your contacts or call history</li>
-    <li>The content of your text messages — the optional SMS filter reads only the sender's number, on-device, and never stores or transmits it</li>
-    <li>Your location</li>
-    <li>Your phone number or device ID</li>
-    <li>Any analytics or tracking data</li>
-    <li>Your Apple ID or personal information</li>
-  </ul>
+<h2>Sharing to the App</h2>
+<p>You can send a contact card, an image (such as a screenshot of recent calls) or text to “Block with Smart Call Blocker” from the share sheet. The app reads only the item you share:</p>
+<ul>
+  <li>From a contact card, it takes only phone numbers.</li>
+  <li>In an image, text is recognized on your device. The image is not saved by the app.</li>
+  <li>From text, it picks out the phone numbers.</li>
+</ul>
+<p>The app keeps at most the numbers, the time and whether they came from a contact, an image or text, on your device, until you review them in the app. No more than 10 numbers can wait at a time. A number that has waited more than 7 days is discarded the next time you open the app. The app never reads your address book.</p>
 
-  <h2>Third-Party Services</h2>
-  <ul>
-    <li><strong>Apple StoreKit</strong> — for subscription management (governed by Apple's privacy policy)</li>
-    <li><strong>Apple CloudKit</strong> — for iCloud sync (governed by Apple's privacy policy)</li>
-  </ul>
-  <p>No third-party analytics, advertising, crash reporting, or tracking SDKs are included.</p>
+<h2>What We Do NOT Access</h2>
+<ul>
+  <li>Your address book or your call history</li>
+  <li>The content of your text messages — the optional SMS filter reads only the sender's number, on-device, and never stores or transmits it</li>
+  <li>Your location</li>
+  <li>Your phone number or device ID</li>
+  <li>Any analytics or tracking data</li>
+  <li>Your Apple Account name, email or password</li>
+</ul>
 
-  <h2>Data Storage</h2>
-  <p>All blocking rules are stored locally on your device using Apple's SwiftData framework.</p>
-  <p>Users who enable iCloud Sync have their rules stored in their personal iCloud account. This data is managed entirely by Apple and subject to <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
+<h2>Network Use and Apple Services</h2>
+<p>The app uses the network only for iCloud and the App Store:</p>
+<ul>
+  <li><strong>Apple CloudKit</strong> — iCloud sync and restore (governed by Apple's privacy policy)</li>
+  <li><strong>Apple StoreKit</strong> — subscriptions, lifetime purchase, restoring purchases and offer codes (governed by Apple's privacy policy)</li>
+</ul>
+<p>Links you tap, such as this page, open outside the app. No third-party analytics, advertising, crash reporting, or tracking SDKs are included. If you turned on sharing analytics with app developers in iOS, Apple may show us crash reports and usage statistics that do not identify you.</p>
 
-  <h2>Data Security</h2>
-  <p>Since no data leaves your device (except to your own iCloud account), there is no risk of server-side data breaches. Your blocking rules are as private as your device.</p>
+<h2>Data Storage and iCloud Sync</h2>
+<p>Your patterns are stored on your device using Apple's SwiftData framework.</p>
+<p>iCloud sync is free and on for everyone signed in to iCloud; the app has no separate switch. Your patterns (country, number pattern, label, on or off, block or allow, and date added) are stored in your own private iCloud database. We cannot read it. Which apps may use iCloud is controlled by iOS, in your iPhone's iCloud settings. If iCloud access changes, iOS may remove the synced patterns from that iPhone, so export them first in the app under Settings › Data. Deleting the app does not by itself delete the copy in your iCloud.</p>
+<p>iCloud data is managed by Apple and subject to <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
 
-  <h2>Children's Privacy</h2>
-  <p>The app does not collect data from any users, including children under 13.</p>
+<h2>Data Security</h2>
+<p>We run no servers, so there is no database of ours that could be breached. Your patterns are protected by your iPhone and your Apple Account.</p>
 
-  <h2>Changes to This Policy</h2>
-  <p>We will update the "Last updated" date if this policy changes. Continued use of the app after changes constitutes acceptance.</p>
+<h2>When You Contact Us</h2>
+<p>If you email us, we receive your email address and whatever you write or attach. If a list update gets stuck, the app can also create a diagnostics file (iOS version, device model, app version and loading status, without phone numbers or patterns). It reaches us only if you choose to send it.</p>
 
-  <h2>Contact</h2>
-  <p>For privacy questions: <a href="mailto:khanhnv3007@gmail.com">khanhnv3007@gmail.com</a></p>
+<h2>Children's Privacy</h2>
+<p>The app does not collect data from any users, including children under 13.</p>
 
-  <hr>
-  <footer>&copy; 2026 Smart Call Blocker. All rights reserved.</footer>
+<h2>Changes to This Policy</h2>
+<p>We will update the "Last updated" date if this policy changes. Continued use of the app after changes constitutes acceptance.</p>
+
+<h2>Contact</h2>
+<p>For privacy questions: <a class="tap" href="mailto:khanhnv3007@gmail.com">khanhnv3007@gmail.com</a></p>
+</main>
+<footer>&copy; 2026 Smart Call Blocker. All rights reserved.</footer>
 </body>
 </html>
