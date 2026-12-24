@@ -38,6 +38,9 @@
     <tr role="row"><td role="cell">CallKit integration</td><td role="cell" data-label="Purpose">System-level call blocking</td><td role="cell" data-label="Stored">The block list is handed to iOS on your device and is never sent to us</td></tr>
     <tr role="row"><td role="cell">SMS sender numbers (only if you enable SMS filtering)</td><td role="cell" data-label="Purpose">Matched on-device against your patterns to classify junk texts</td><td role="cell" data-label="Stored">Never stored, never transmitted — the filter runs entirely on your device</td></tr>
     <tr role="row"><td role="cell">What you share to the app: a contact card, an image or text</td><td role="cell" data-label="Purpose">Find the phone numbers in it so you can block them</td><td role="cell" data-label="Stored">The numbers, the time and the kind of item, on your device, until you review them in the app</td></tr>
+    <tr role="row"><td role="cell">Blocking status: whether blocking works, how many patterns and numbers, and when it was updated</td><td role="cell" data-label="Purpose">Shown by the widgets and the Control Center control</td><td role="cell" data-label="Stored">A small file on your device, never sent anywhere</td></tr>
+    <tr role="row"><td role="cell">Which patterns a pause turned off</td><td role="cell" data-label="Purpose">Turn the same patterns on again when you resume</td><td role="cell" data-label="Stored">On your device, never sent anywhere</td></tr>
+    <tr role="row"><td role="cell">A number you give to Siri or Shortcuts to check</td><td role="cell" data-label="Purpose">Look it up in your block list</td><td role="cell" data-label="Stored">Looked up on your device only</td></tr>
     <tr role="row"><td role="cell">iCloud sync (on for everyone signed in to iCloud)</td><td role="cell" data-label="Purpose">Keep your patterns the same across your devices</td><td role="cell" data-label="Stored">Your private iCloud database (Apple-managed)</td></tr>
   </tbody>
 </table>
@@ -71,8 +74,11 @@
 
 <h2>Data Storage and iCloud Sync</h2>
 <p>Your patterns are stored on your device using Apple's SwiftData framework.</p>
-<p>iCloud sync is free and on for everyone signed in to iCloud; the app has no separate switch. Your patterns (country, number pattern, label, on or off, block or allow, and date added) are stored in your own private iCloud database. We cannot read it. Which apps may use iCloud is controlled by iOS, in your iPhone's iCloud settings. If iCloud access changes, iOS may remove the synced patterns from that iPhone, so export them first in the app under Settings › Data. Deleting the app does not by itself delete the copy in your iCloud.</p>
+<p>iCloud sync is free and on for everyone signed in to iCloud; the app has no separate switch. Your patterns (country, number pattern, label, on or off, block or allow, and date added) are stored in your own private iCloud database. We cannot read it. Which apps may use iCloud is controlled by iOS, in your iPhone's iCloud settings. If iCloud access changes, iOS may remove the synced patterns from that iPhone, so export them first in the app under Settings › Data. If the patterns disappear this way, numbers that iOS already blocks stay blocked until you decide in the app what happens to them. Deleting the app does not by itself delete the copy in your iCloud.</p>
 <p>iCloud data is managed by Apple and subject to <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
+
+<h2>Notifications</h2>
+<p>Notifications are created on your iPhone, not sent by a server: when a long load finishes or needs you, and to remind you before a gift subscription ends. The app asks for permission first.</p>
 
 <h2>Data Security</h2>
 <p>We run no servers, so there is no database of ours that could be breached. Your patterns are protected by your iPhone and your Apple Account.</p>
