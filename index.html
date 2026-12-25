@@ -38,8 +38,12 @@
     <tr role="row"><td role="cell">CallKit integration</td><td role="cell" data-label="Purpose">System-level call blocking</td><td role="cell" data-label="Stored">The block list is handed to iOS on your device and is never sent to us</td></tr>
     <tr role="row"><td role="cell">SMS sender numbers (only if you enable SMS filtering)</td><td role="cell" data-label="Purpose">Matched on-device against your patterns to classify junk texts</td><td role="cell" data-label="Stored">Never stored, never transmitted — the filter runs entirely on your device</td></tr>
     <tr role="row"><td role="cell">What you share to the app: a contact card, an image or text</td><td role="cell" data-label="Purpose">Find the phone numbers in it so you can block them</td><td role="cell" data-label="Stored">The numbers, the time and the kind of item, on your device, until you review them in the app</td></tr>
+    <tr role="row"><td role="cell">Screenshots you choose in the app (up to 5 at a time)</td><td role="cell" data-label="Purpose">Find the phone numbers in them so you can block them</td><td role="cell" data-label="Stored">Never stored; only the patterns you save are kept</td></tr>
+    <tr role="row"><td role="cell">Whether the clipboard holds a phone number</td><td role="cell" data-label="Purpose">Offer to paste it</td><td role="cell" data-label="Stored">Not stored; the text is read only when you tap Paste</td></tr>
     <tr role="row"><td role="cell">Blocking status: whether blocking works, how many patterns and numbers, and when it was updated</td><td role="cell" data-label="Purpose">Shown by the widgets and the Control Center control</td><td role="cell" data-label="Stored">A small file on your device, never sent anywhere</td></tr>
     <tr role="row"><td role="cell">Which patterns a pause turned off</td><td role="cell" data-label="Purpose">Turn the same patterns on again when you resume</td><td role="cell" data-label="Stored">On your device, never sent anywhere</td></tr>
+    <tr role="row"><td role="cell">Which patterns you turned off to fit the free plan</td><td role="cell" data-label="Purpose">Offer to turn them on again with Premium</td><td role="cell" data-label="Stored">On your device, never sent anywhere</td></tr>
+    <tr role="row"><td role="cell">The number of a guided test call, while the test is open</td><td role="cell" data-label="Purpose">Remove the test number afterwards</td><td role="cell" data-label="Stored">On your device until it is removed; like your patterns, it can sync through your iCloud</td></tr>
     <tr role="row"><td role="cell">A number you give to Siri or Shortcuts to check</td><td role="cell" data-label="Purpose">Look it up in your block list</td><td role="cell" data-label="Stored">Looked up on your device only</td></tr>
     <tr role="row"><td role="cell">iCloud sync (on for everyone signed in to iCloud)</td><td role="cell" data-label="Purpose">Keep your patterns the same across your devices</td><td role="cell" data-label="Stored">Your private iCloud database (Apple-managed)</td></tr>
   </tbody>
@@ -53,6 +57,12 @@
   <li>From text, it picks out the phone numbers.</li>
 </ul>
 <p>The app keeps at most the numbers, the time and whether they came from a contact, an image or text, on your device, until you review them in the app. No more than 10 numbers can wait at a time. A number that has waited more than 7 days is discarded the next time you open the app. The app never reads your address book.</p>
+
+<h2>Choosing Screenshots in the App</h2>
+<p>You can choose up to 5 screenshots with the system photo picker. The app gets only the pictures you pick and asks for no access to your photo library. A picture that is kept in iCloud is downloaded by iOS. Text is recognized on your iPhone, the picture is not stored and never leaves your iPhone, and only the patterns you decide to save are kept.</p>
+
+<h2>The Clipboard</h2>
+<p>When the app is open, it asks iOS whether the clipboard holds a phone number, so it can offer to paste it. iOS answers without giving the app the text. The app reads the text only when you tap the system Paste button.</p>
 
 <h2>What We Do NOT Access</h2>
 <ul>
